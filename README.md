@@ -1,8 +1,6 @@
 I build tools that let AI coding agents work on real computers: desktop apps, Office files and multi-agent workflows.
 
-All my tools and apps are on [qlinter.org](https://qlinter.org).
-
-[![Sponsor acus9345 on GitHub](https://img.shields.io/badge/Sponsor-30363d?style=for-the-badge&logo=githubsponsors&logoColor=db61a2)](https://github.com/sponsors/acus9345)
+All my tools and apps are on [qlinter.org](https://qlinter.org).               [![Sponsor acus9345 on GitHub](https://img.shields.io/badge/Sponsor-30363d?style=for-the-badge&logo=githubsponsors&logoColor=db61a2)](https://github.com/sponsors/acus9345)
 
 ## deskcrew
 
