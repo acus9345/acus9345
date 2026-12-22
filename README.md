@@ -2,6 +2,8 @@ I build tools that let AI coding agents work on real computers: desktop apps, Of
 
 All my tools and apps are on [qlinter.org](https://qlinter.org).
 
+[![Sponsor acus9345 on GitHub](https://img.shields.io/badge/Sponsor-30363d?style=for-the-badge&logo=githubsponsors&logoColor=db61a2)](https://github.com/sponsors/acus9345)
+
 ## deskcrew
 
 Every coding agent gets its own cursor on your desktop and works in the background, so your mouse and keyboard stay yours. It's a single command, so Claude Code, Codex, Cursor, Gemini CLI and any other agent that can run a shell command can use it. It also runs as an MCP server.
